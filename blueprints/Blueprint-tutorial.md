@@ -1,6 +1,3 @@
-Creating your first blueprint
-====================================================
-
 This step-by-step guide will walk you through creating a configurable [Bootstrap carousel](http://getbootstrap.com/javascript/#carousel) blueprint using [Middleman](http://middlemanapp.com')
 
 ## Requirements

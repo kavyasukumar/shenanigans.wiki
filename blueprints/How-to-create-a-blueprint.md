@@ -1,5 +1,3 @@
-How to create a blueprint
-=========================
 A blueprint can be thought of as a parameterized project template stored in a git repository. 
 
 When a blueprint is added to Autotune, Autotune clones the git repo and allows the users create projects from the blueprint and plug in data.
