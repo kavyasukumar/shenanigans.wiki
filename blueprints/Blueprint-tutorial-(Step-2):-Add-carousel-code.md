@@ -5,6 +5,8 @@ Follow instructions in [[step 1|Blueprint-tutorial-(Step-1):-Intializing-your pr
 ## Adding bootstrap carousel
 Now that we have a barebones middleman app running, let us add a bootstrap image carousel to it.
 
+> Here, we'll write the code for carousel assuming that all configuration data like images and captions come from `data/autotune.json` file. Later, we'll wire up autotune to write configuration to this file when the project is built.
+
 1. Include Bootstrap on the page
 	
 	In `source/layouts/layout.erb` file, add the following lines inside the `<head>` tag
