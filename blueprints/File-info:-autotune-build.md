@@ -1,8 +1,8 @@
 Autotune-build is a shell script that contains the build script for the project.
 
 It should do two things
-	- Build the project.
-	- Make the configuration data available to the project.
+- Build the project.
+- Make the configuration data available to the project.
 
 Configuration is available to this file via standard input. Eg: `DATA=$(</dev/stdin)`
 
