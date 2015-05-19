@@ -7,7 +7,7 @@ For a blueprint to work in Autotune, it must contain [certain files](TODO Add li
 ## Making the carousel a blueprint
 1. `autotune-config.json`
 
-	Autotune uses this file to create project configuration we added in the autotune.json file. Read more about configuring this file [here](TODO add link)
+	Autotune uses this file to create project configuration in the format we added in the autotune.json file in the last step. Read more about configuring this file [[here|File-info:-autotune-config.json]].
 
 	Add a `autotune-config.json` file in the project folder and copy the following into it.
 
@@ -52,6 +52,7 @@ For a blueprint to work in Autotune, it must contain [certain files](TODO Add li
 
 2. `autotune-build`
 
+This file should build the project and copy the configuration so that your blueprint can access it. Read more about this file [[here|File-info:-autotune-build]].
 Create a `autotune-build` file at the project root and add the following lines
 
 	```sh
