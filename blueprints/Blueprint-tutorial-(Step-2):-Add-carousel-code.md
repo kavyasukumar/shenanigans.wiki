@@ -96,7 +96,7 @@ Now that we have a barebones middleman app running, let us add a bootstrap image
 	set :vertical, data.autotune.theme
 	```
 
-	Change the build specific configiration section at the end of the file to the following
+	Change the build specific configuration section at the end of the file to the following
 
 	```rb
 	configure :build do
