@@ -3,18 +3,19 @@ A blueprint can be thought of as a parameterized project template stored in a gi
 When a blueprint is added to Autotune, Autotune clones the git repo and allows the users create projects from the blueprint and plug in data.
 
 ## Getting started
-To create a blueprint, create a github repository. Make sure that your Autotune setup has read privileges to your blueprint repository.
+
+Follow this [[step-by-step guide| Blueprint-tutorial-(Step-1):-Intializing-your project]] to create your first blueprint.
 
 ## Required files
 For Autotune to recognize a repo as a blueprint, it must contain the following files in addition to its own code
 
-- ### `autotune-config.json`
+- #### `autotune-config.json`
 	
 	This JSON file provides important metadata about your blueprint to Autotune including title, description, thumbnail image and the inputs required by your blueprint.
 
 	The JSON specifed in the `form` attribute of this file is used to generate an HTML input form using [AlapacaJS](http://alpacajs.org/docs/api/forms.html). Read more [here](TODO add link).
 
-- ### `autotune-build.config`
+- #### `autotune-build`
 	
 	This file tells Autotune how to build your blueprint project. It also makes the project configuration data available to your blueprint's template.
 
@@ -31,7 +32,7 @@ For Autotune to recognize a repo as a blueprint, it must contain the following f
 
 	$BUILD_COMMAND
 	```
-- ### `embed.txt`
+- #### `embed.txt`
 	
 	The blueprint, when built, should have the embed code for the blueprint at embed.txt url.
 
@@ -46,7 +47,8 @@ For Autotune to recognize a repo as a blueprint, it must contain the following f
 	```
 
 ## Example
-A step-by-step guide to creating a blueprint is available [here](TODO add link).
+TODO: list blueprint examples here
+
 ## Supported languages
 
 Autotune, in its current version, supports blueprints written in ruby.
