@@ -1,1 +1,29 @@
-TODO : Add autotune-build info here
+Autotune-build is a shell script that contains the build script for the project.
+
+It should do two things
+	- Build the project.
+	- Make the configuration data available to the project.
+
+Configuration is available to this file via standard input. Eg: `DATA=$(</dev/stdin)`
+
+Make sure that the file has execution permission.
+
+	```sh
+	chmod +x autotune-build
+	```
+
+### Example Middleman blueprint build file
+
+	```sh
+	#!/bin/bash
+
+	BUILD_COMMAND="bundle exec middleman build"
+	INPUT_DATA=$(</dev/stdin)
+	SAVE_DATA_TO=data/autotune.json
+
+	echo "Saving autotune data to $SAVE_DATA_TO"
+	mkdir -p `dirname $SAVE_DATA_TO`
+	echo "$INPUT_DATA" > $SAVE_DATA_TO
+
+	$BUILD_COMMAND
+	```
