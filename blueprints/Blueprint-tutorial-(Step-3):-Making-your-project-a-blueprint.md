@@ -52,7 +52,8 @@ For a blueprint to work in Autotune, it must contain [certain files](TODO Add li
 
 2. `autotune-build`
 
-This file should build the project and copy the configuration so that your blueprint can access it. Read more about this file [[here|File-info:-autotune-build]].
+This file should contain the script to build the project and copy the configuration so that your blueprint can access it. Read more about this file [[here|File-info:-autotune-build]].
+
 Create a `autotune-build` file at the project root and add the following lines
 
 	```sh
