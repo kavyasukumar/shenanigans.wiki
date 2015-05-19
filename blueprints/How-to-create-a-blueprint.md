@@ -8,7 +8,7 @@ For Autotune to recognize a repo as a blueprint, it must contain the following f
 | File Name              | Purpose                                                                                                                                                              |
 |------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [[ autotune-config.json| File-info:-autotune-config.json]]| This JSON file provides important metadata about your blueprint to Autotune including title, description, thumbnail image and the inputs required by your blueprint. |
-| [[ autotune-build| File-info:-autotune-build]]       | This file tells Autotune how to build your blueprint project. It also makes the project configuration data available to your blueprint's template.                   |
+| [[ autotune-build| File-info:-autotune-build]]       | This file tells Autotune how to build your blueprint project. It also makes the project configuration data available to your blueprint.                   |
 | `embed.txt`            | This is not necessarily a file. The url path `\embed.txt` on your project must return the embed code for the blueprint.                                                |
 
 ## Tutorial
