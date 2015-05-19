@@ -1,11 +1,12 @@
 This is part 3 of a step-by-step guide to creating a configurable [Bootstrap carousel](http://getbootstrap.com/javascript/#carousel) blueprint. 
 
-Read steps [[1|Blueprint-tutorial-(Step-1):-Intializing-your project]] and [[2|Blueprint-tutorial-(Step-2)-Add-carousel-code]] before this.
+Read steps [[1|Blueprint-tutorial-(Step-1):-Intializing-your project]] and [[2|Blueprint-tutorial-(Step-2):-Add-carousel-code]] before this.
 
 For a blueprint to work in Autotune, it must contain [certain files](TODO Add link).
 
 ## Making the carousel a blueprint
 1. `autotune-config.json`
+
 	Autotune uses this file to create project configuration we added in the autotune.json file. Read more about configuring this file [here](TODO add link)
 
 	Add a `autotune-config.json` file in the project folder and copy the following into it.
@@ -50,6 +51,7 @@ For a blueprint to work in Autotune, it must contain [certain files](TODO Add li
 	```
 
 2. `autotune-build`
+
 Create a `autotune-build` file at the project root and add the following lines
 
 	```sh
@@ -66,6 +68,7 @@ Create a `autotune-build` file at the project root and add the following lines
 	$BUILD_COMMAND
 	```
 3. `embed.txt.erb`
+
 This is the embed code for projects created from the project. It is recommended that you use Pym.js to dynamically resize the iframe on content change.
 
 	- Copy [`Pym.js`](http://blog.apps.npr.org/pym.js/dist/pym.min.js) to the `source/javascripts' folder.
@@ -85,6 +88,8 @@ Add a `embed.txt.erb` file in the `source` folder. Copy the following lines to t
 	new pym.Parent('<%=data.autotune.slug %>__graphic', '<%=asset_url('/') %>', {xdomain: '.*\.voxmedia\.com'});
 	</script>
 	```
+
+	
 ## Adding to Autotune
  
 Commit changes to your project and push the changes to `master` branch of your repo.
