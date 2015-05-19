@@ -69,18 +69,23 @@ Create a `autotune-build` file at the project root and add the following lines
 
 	$BUILD_COMMAND
 	```
+
+Run `chmod +x autotune-build` from the terminal to make sure that the file has execution permission.
+
 3. `embed.txt.erb`
 
 This is the embed code for projects created from the project. It is recommended that you use Pym.js to dynamically resize the iframe on content change.
 
 	- Copy [`Pym.js`](http://blog.apps.npr.org/pym.js/dist/pym.min.js) to the `source/javascripts' folder.
-	- Include the file in the index.html.erb file by adding this at the end of the file `<%= javascript_include_tag  "pym" %>`
+	- Include the file in the index.html.erb file by adding this at the end of the file `<%= javascript_include_tag  "pym" %>` but before including `slideshow.js`
 	- Initialize Pym child in the slideshow javascript, by adding the following line 
 		```js
 		var pymChild = new pym.Child();
 		```
 	- Add ` pymChild.sendHeight();` to the end of addSlides function
-Now you are erqady to cerate a embed code.
+
+Now you are ready to create a embed code.
+
 Add a `embed.txt.erb` file in the `source` folder. Copy the following lines to the file
 
 	```erb
@@ -90,6 +95,10 @@ Add a `embed.txt.erb` file in the `source` folder. Copy the following lines to t
 	new pym.Parent('<%=data.autotune.slug %>__graphic', '<%=asset_url('/') %>', {xdomain: '.*\.voxmedia\.com'});
 	</script>
 	```
+
+4. Thumbnail
+
+Finally, add a image at the root and name it thumbnail.jpg
 
 	
 ## Adding to Autotune
