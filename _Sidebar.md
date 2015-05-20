@@ -1,3 +1,4 @@
+* [Home|home]]
 * [[Getting started|setup]] 
 * [[How to create a blueprint| How-to-create-a-blueprint]]
 * [[Troubleshooting| Troubleshooting]]
