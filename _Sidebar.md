@@ -1,6 +1,4 @@
 * [[Getting started|setup]] 
-* [[Blueprints|Blueprints]]
- * [[How to create a blueprint| How-to-create-a-blueprint]]
- * [[File format info |]]
-* Troubleshooting
-* Contribution guidelines
+* [[How to create a blueprint| How-to-create-a-blueprint]]
+* [[Troubleshooting|Troubleshooting]
+* [[Contribution guidelines|Contribution-guidelines]]
