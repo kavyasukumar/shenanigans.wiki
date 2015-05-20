@@ -70,7 +70,7 @@ For instance, JSON snippet below will generate a form with a text input field an
 ### Form builder
 
 Autotune, conveniently, provides a form builder for creating forms for your blueprints. You can access it at
-<http://[AUTOTUE_LOCATION]/blueprints/[BLUEPRINT_NAME]/builder>
+<http://[AUTOTUNE_LOCATION]/blueprints/[BLUEPRINT_NAME]/builder>
 
 [[/images/formbuilder.gif]]
 
