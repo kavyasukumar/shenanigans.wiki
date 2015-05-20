@@ -15,7 +15,7 @@ This file in the blueprint's repo provides important data about the blueprint to
 
 [Alpaca](http://alpacajs.org/index.html) is a library that converts JSON schemas into HTML forms. Autotune uses Alpaca for creating project input forms.
 
-[[images\form.jpg]]
+[[/images/form.png]]
 
 For instance, the code below will generate a form with a text input field and a drop down as shown in the image.
 
