@@ -10,4 +10,5 @@ Welcome to the **Autotune** - a centralized management system for your charts, g
 * [[Getting started|setup]] 
 * [[How to create a blueprint| How-to-create-a-blueprint]]
 * [[Troubleshooting|Troubleshooting]]
+* [[Reporting bugs| Reporting-bugs]]
 * [[Contribution guidelines|Contribution-guidelines]]
