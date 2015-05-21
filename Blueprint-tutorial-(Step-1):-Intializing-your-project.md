@@ -1,5 +1,7 @@
 This step-by-step guide will walk you through creating a configurable [Bootstrap carousel](http://getbootstrap.com/javascript/#carousel) blueprint using [Middleman](http://middlemanapp.com')
 
+Code is available in this [repo](https://github.com/kavyasukumar/autotune-slideshow).
+
 ## Requirements
 Make sure you have `middleman` installed. If not run `gem install middleman` from the terminal.
 
