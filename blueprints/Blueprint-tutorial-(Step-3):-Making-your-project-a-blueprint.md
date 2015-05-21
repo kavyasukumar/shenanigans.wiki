@@ -4,9 +4,10 @@ Code is available in this [repo](https://github.com/kavyasukumar/autotune-slides
 
 Read steps [[1|Blueprint-tutorial-(Step-1):-Intializing-your project]] and [[2|Blueprint-tutorial-(Step-2):-Add-carousel-code]] before this.
 
+## Making the carousel a blueprint
+
 For a blueprint to work in Autotune, it must contain [certain files](https://github.com/voxmedia/autotune/wiki/How-to-create-a-blueprint#required-files). In this step, we will add those files.
 
-## Making the carousel a blueprint
 1. `autotune-config.json`
 
 	Autotune uses this file to create project configuration in the format we added in the autotune.json file in the last step. Read more about configuring this file [[here|File-info:-autotune-config.json]].
