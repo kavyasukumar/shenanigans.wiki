@@ -1,5 +1,7 @@
 This is part 3 of a step-by-step guide to creating a configurable [Bootstrap carousel](http://getbootstrap.com/javascript/#carousel) blueprint. 
 
+Code is available in this [repo](https://github.com/kavyasukumar/autotune-slideshow).
+
 Read steps [[1|Blueprint-tutorial-(Step-1):-Intializing-your project]] and [[2|Blueprint-tutorial-(Step-2):-Add-carousel-code]] before this.
 
 For a blueprint to work in Autotune, it must contain [certain files](TODO Add link).
