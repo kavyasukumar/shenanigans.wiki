@@ -4,7 +4,7 @@ Code is available in this [repo](https://github.com/kavyasukumar/autotune-slides
 
 Read steps [[1|Blueprint-tutorial-(Step-1):-Intializing-your project]] and [[2|Blueprint-tutorial-(Step-2):-Add-carousel-code]] before this.
 
-For a blueprint to work in Autotune, it must contain [certain files](TODO Add link).
+For a blueprint to work in Autotune, it must contain [certain files](TODO Add link). In this step, we will add those files.
 
 ## Making the carousel a blueprint
 1. `autotune-config.json`
