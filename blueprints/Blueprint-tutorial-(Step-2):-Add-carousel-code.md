@@ -1,4 +1,6 @@
-This is part 2 of a step-by-step guide to creating a configurable [Bootstrap carousel](http://getbootstrap.com/javascript/#carousel) blueprint. 
+This is part 2 of a step-by-step guide to creating a configurable [Bootstrap carousel](http://getbootstrap.com/javascript/#carousel) blueprint.
+
+Code is available in this [repo](https://github.com/kavyasukumar/autotune-slideshow).
 
 Follow instructions in [[step 1|Blueprint-tutorial-(Step-1):-Intializing-your project]] before doing this.
 
