@@ -16,7 +16,8 @@ For Autotune to recognize a repo as a blueprint, it must contain the following f
 Follow this [[step-by-step guide| Blueprint-tutorial-(Step-1):-Intializing-your project]] to create your first blueprint.
 
 ## Example
-TODO: list blueprint examples here
+
+Check out the [[list of blueprints|Example-blueprints]].
 
 ## Supported languages
 
