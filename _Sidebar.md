@@ -1,5 +1,6 @@
 * [[Home|home]]
 * [[Getting started|setup]] 
 * [[How to create a blueprint| How-to-create-a-blueprint]]
+* [[Example blueprints|Example-blueprints]]
 * [[Troubleshooting| Troubleshooting]]
 * [[Contribution guidelines|Contribution-guidelines]]
