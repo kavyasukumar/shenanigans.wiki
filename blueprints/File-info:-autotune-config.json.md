@@ -4,7 +4,7 @@ This file in the blueprint's repo provides important data about the blueprint to
 
 |      Field     | Required |       Type       | Purpose                                                                                                                                                                  |
 |:--------------:|:--------:|:----------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     `name`     |   true   |      string      | Blueprint name. <br/>Displayed in various places including `projects` page                                                                                               |
+|     `name`     |   true   |      string      | Blueprint name.          |
 | `instructions` |   false  |     markdown     | Instructions for users making projects from the blueprint.<br/>Displayed on the sidebar of the `projects` page                                                           |
 |     `type`     |   true   |      string      | Blueprint and project type.<br/> Used in the type filter on the `blueprints` and `projects` pages.                                                                       |
 |     `tags`     |   true   | array of strings | Blueprints and Projects tags. <br/> Used to filter the projects on `projects` page.                                                                                      |
