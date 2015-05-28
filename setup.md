@@ -11,7 +11,11 @@ Then create a new rails app:
 
 ```sh
 rails new autotune_app -m https://raw.githubusercontent.com/voxmedia/autotune/master/rails_template.rb
+```
+Now your autotune rails project is ready to go. 
 
+To start the server, run the following
+```sh
 cd autotune_app
 bundle exec foreman start
 ```
