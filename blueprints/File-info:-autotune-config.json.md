@@ -9,7 +9,7 @@ This file in the blueprint's repo provides important data about the blueprint to
 |     `type`     |   true   |      string      | Blueprint and project type.<br/> Used in the type filter on the `blueprints` and `projects` pages. |
 |     `tags`     |   false  | array of strings | Blueprints and Projects tags. <br/> Used to filter the projects on `projects` page. |
 |    `themes`    |   false  |      array       | List of themes that this blueprint supports. Defaults to all themes. |
-|   `thumbnail`  |   false  |      string      | Local path to a thumbnail to use for the blueprint. Used on the `blueprint` page and `new project` page. |
+|   `thumbnail`  |   false  |      string      | Relative path to a thumbnail to use for the blueprint. Used on the `blueprint` page and `new project` page. |
 |    `authors`   |   false  | array of strings | Name and email of the blueprint author |
 |  `deploy_dir`  |   false  |      string      | Deploy this directory when build is completed. This should be a relative path to where your static site generator puts it's built files. Defaults to `build`. |
 |     `form`     | true     |       json       | This field should be a valid [Alpaca](http://alpacajs.org/docs/api/forms.html) form. Autotune uses this to generate input form for projects created form this blueprint. |
