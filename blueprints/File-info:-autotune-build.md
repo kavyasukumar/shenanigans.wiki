@@ -1,4 +1,4 @@
-Autotune-build is a shell script that contains the build script for the project.
+`autotune-build` is a shell script that contains the build script for the project.
 
 It should do two things
 - Build the project.
