@@ -1,3 +1,5 @@
+`/autotune-config.json`
+
 This file in the blueprint's repo provides important data about the blueprint to Autotune.
 
 ### Blueprint Metadata
