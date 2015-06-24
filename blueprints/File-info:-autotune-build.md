@@ -1,8 +1,9 @@
 `autotune-build` is an executable file that builds the static site. Usually a shell script, but could be python, ruby or whatevs.
 
-It should do two things
-- Build the project.
+It should...
+- Read the data from `/dev/stdin`.
 - Make the configuration data available to the project.
+- Build the project.
 
 Configuration is available to this file via standard input. Eg: `DATA=$(</dev/stdin)`
 
@@ -12,7 +13,7 @@ Make sure that the file has execution permission.
 chmod +x autotune-build
 ```
 
-### Example Middleman blueprint build file
+### Example [Middleman](https://middlemanapp.com/) blueprint build file
 
 ```sh
 #!/bin/bash
