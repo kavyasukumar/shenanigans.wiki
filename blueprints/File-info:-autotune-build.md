@@ -1,4 +1,4 @@
-`autotune-build` is a shell script that contains the build script for the project.
+`autotune-build` is an executable file that builds the static site. Usually a shell script, but could be python, ruby or whatevs.
 
 It should do two things
 - Build the project.
