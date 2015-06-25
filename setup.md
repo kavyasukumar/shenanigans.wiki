@@ -1,21 +1,61 @@
 Autotune is a [Rails engine](http://guides.rubyonrails.org/engines.html#what-are-engines-questionmark) that you can use in your own app.
 
-You'll need to setup a new Rails app to start. First make sure you have redis, sqlite, some sort
+Autotune will run on Unix systems, there is no intention to support Windows.
+
+You'll need to setup a new Rails app to start. First make sure you have `redis`, `sqlite`, some sort
 of ruby, and rails.
 
-```sh
+### Prereqs
+
+On Mac OS X, we recommend using [homebrew](http://brew.sh/). Please follow the instructions to setup your dev environment.
+
+Once homebrew installation is complete, install some things:
+
+```bash
+brew update
+brew install redis sqlite
+```
+
+#### Rails 2.1
+
+Autotune is developed against Ruby 2.1. Mac OS X Yosemite ships with ruby 2.0. Autotune may run on ruby 2.0. I tried it once and it did.
+
+The best way to get setup is to use `rbenv`. You can skip this if you use `rvm` or just install a new ruby via your package manager.
+
+On Mac OS X:
+
+```bash
+brew install ruby-build rbenv
+```
+
+Brew will show some instructions to finish `rbenv` setup. Please follow them. Once you finish that start a new terminal session. From there run:
+
+```bash
+rbenv install 2.1.5
+rbenv global 2.1.5
+```
+
+And start a new terminal session.
+
+## Autotune setup
+
+With prerequisites installed, install the rails gem (you may have to `sudo`):
+
+```bash
 gem install rails
 ```
 
 Then create a new rails app:
 
-```sh
+```bash
 rails new autotune_app -m https://raw.githubusercontent.com/voxmedia/autotune/master/rails_template.rb
 ```
 Now your autotune rails project is ready to go. 
 
 To start the server, run the following
-```sh
+```bash
 cd autotune_app
 bundle exec foreman start
 ```
+
+The site will be running at [http://localhost:3000](http://localhost:3000).
