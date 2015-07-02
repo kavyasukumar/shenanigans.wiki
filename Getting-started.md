@@ -2,14 +2,14 @@ News-apps teams everywhere are building tools to generate reusable components li
 
 Autotune simplifies the process by abstracting away a lot of these repeated tasks and standardizing it while providing an interface to manage and keep track of all these projects.
 
-#### Blueprints
+## Blueprints
 We're calling these Autotune-friendly tool templates `blueprints`. 
 
 
 - [[ Using existing blueprints | using-a-blueprint?]]
 - [[ Creating a new blueprint | how-to-create-a-blueprint]]
 
-#### Projects 
+## Projects 
 A `project` is a specific instance of a blueprint with data associated with it.
 
 ## Setup
@@ -17,3 +17,6 @@ Follow setup instructions [[ here| setup]].
 
 ## How does it work?
 Read more about the architecture and how it works [[ here | how-does-autotune-work?]]
+
+## Dependencies
+See a list of [[Dependencies]].
