@@ -1,6 +1,4 @@
-A blueprint can be thought of as a parameterized project template stored in a git repository. 
-
-When a blueprint is added to Autotune, Autotune clones the git repo and allows the users create projects from the blueprint and plug in data.
+A [[ blueprint | Getting-Started#blueprints]] is a parameterized project template stored in a git repository. 
 
 ## Required files
 For Autotune to recognize a repo as a blueprint, it must contain the following files in addition to its own code
@@ -15,7 +13,7 @@ For Autotune to recognize a repo as a blueprint, it must contain the following f
 
 Follow this [[step-by-step guide| Blueprint-tutorial-(Step-1):-Intializing-your project]] to create your first blueprint.
 
-## Example
+## Examples
 
 Check out the [[list of blueprints|Example-blueprints]].
 
