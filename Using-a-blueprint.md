@@ -1,6 +1,6 @@
 First make sure you have Autotune [[ setup | setup]].
 
-1. Find the git repository for the blueprint you want to use. Copy the repo link.
+1. Find the git repository for the blueprint you want to use. Copy the repo link. See some examples [[here|Example-blueprints]].
 2. Open Autotune and go to the blueprints page.
 3. Click new blueprint and enter a name.
 4. Paste the link from step 1
