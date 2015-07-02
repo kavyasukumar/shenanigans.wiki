@@ -8,102 +8,102 @@ Read steps [[1|Blueprint-tutorial-(Step-1):-Intializing-your project]] and [[2|B
 
 For a blueprint to work in Autotune, it must contain [certain files](https://github.com/voxmedia/autotune/wiki/How-to-create-a-blueprint#required-files). In this step, we will add those files.
 
-1. `autotune-config.json`
+### 1. `autotune-config.json`
 
-	Autotune uses this file to create project configuration in the format we added in the autotune.json file in the last step. Read more about configuring this file [[here|File-info:-autotune-config.json]].
+Autotune uses this file to create project configuration in the format we added in the autotune.json file in the last step. Read more about configuring this file [[here|File-info:-autotune-config.json]].
 
-	Add a `autotune-config.json` file in the project folder and copy the following into it.
+Add a `autotune-config.json` [file](https://github.com/kavyasukumar/autotune-slideshow/blob/master/autotune-config.json) in the project folder and copy the following into it.
 
-	```json
-	{
-	  "name": "Carousel blueprint",
-	  "description": "Blueprint for creating a bootstrap carousel.",
-	  "instructions": "### Instructions\n Add as many images and captions as needed.",
-	  "type": "app",
-	  "tags": ["Example"],
-	  "thumbnail": "thumbnail.jpg",
-	  "authors": ["Kavya Sukumar <kavya.sukumar@voxmedia.com>"],
-	  "form": {
-	    "schema": {
-	      "type": "object",
-	      "properties": {
-	        "images": {
-	          "type": "array",
-	          "title": "Images",
-	          "items": {
-	              "title":"<span class='label label-primary'>Image</span>",
-	            "type": "object",
-	            "minItems": 2,
-	            "properties": {
-	              "src": {
-	                "title": "Image Url",
-	                "type": "string",
-	                "required": true
-	              },
-	              "caption": {
-	                "title": "Caption (optional)",
-	                "type": "string"
-	              }
-	            }
-	          }
-	        }
-	      }
-	    }
-	  }
-	}
+```json
+{
+  "name": "Carousel blueprint",
+  "description": "Blueprint for creating a bootstrap carousel.",
+  "instructions": "### Instructions\n Add as many images and captions as needed.",
+  "type": "app",
+  "tags": ["Example"],
+  "thumbnail": "thumbnail.jpg",
+  "authors": ["Kavya Sukumar <kavya.sukumar@voxmedia.com>"],
+  "form": {
+    "schema": {
+      "type": "object",
+      "properties": {
+        "images": {
+          "type": "array",
+          "title": "Images",
+          "items": {
+              "title":"<span class='label label-primary'>Image</span>",
+            "type": "object",
+            "minItems": 2,
+            "properties": {
+              "src": {
+                "title": "Image Url",
+                "type": "string",
+                "required": true
+              },
+              "caption": {
+                "title": "Caption (optional)",
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+### 2. `autotune-build`
+
+This file should contain the script to build the project and copy the configuration so that your blueprint can access it. Read more about this file [[here|File-info:-autotune-build]].
+
+Create a `autotune-build` [file](https://github.com/kavyasukumar/autotune-slideshow/blob/master/autotune-build) at the project root and add the following lines
+
+```sh
+#!/bin/bash
+
+BUILD_COMMAND="bundle exec middleman build"
+INPUT_DATA=$(</dev/stdin)
+SAVE_DATA_TO=data/autotune.json
+
+echo "Saving autotune data to $SAVE_DATA_TO"
+mkdir -p `dirname $SAVE_DATA_TO`
+echo "$INPUT_DATA" > $SAVE_DATA_TO
+
+$BUILD_COMMAND
+```
+
+> Run `chmod +x autotune-build` from the terminal to make sure that the file has execution permission.
+
+### 3. `embed.txt.erb`
+
+This is the embed code for projects created from the project. It is recommended that you use Pym.js to dynamically resize the iframe on content change.
+
+- Copy [`Pym.js`](http://blog.apps.npr.org/pym.js/dist/pym.min.js) to the `source/javascripts` folder.
+- Include the file in the index.html.erb file by adding this at the end of the file ```<%= javascript_include_tag  "pym" %>``` but before including `slideshow.js` like [here.](https://github.com/kavyasukumar/autotune-slideshow/blob/master/source/index.html.erb#L20)
+- Initialize Pym child in the slideshow javascript, by adding the following line 
+
+
+	```js
+	var pymChild = new pym.Child();
 	```
+- Add ` pymChild.sendHeight();` to the end of addSlides function
 
-2. `autotune-build`
+Now you are ready to create a embed code.
 
-	This file should contain the script to build the project and copy the configuration so that your blueprint can access it. Read more about this file [[here|File-info:-autotune-build]].
+Add a `embed.txt.erb` [file](https://github.com/kavyasukumar/autotune-slideshow/blob/master/source/embed.txt.erb) in the `source` folder. Copy the following lines to the file
 
-	Create a `autotune-build` file at the project root and add the following lines
+```erb
+<div data-analytics-class="embed" id="<%=data.autotune.slug %>__graphic"></div>
+<%=javascript_include_tag('pym') %>
+<script type="text/javascript">
+new pym.Parent('<%=data.autotune.slug %>__graphic', '<%=asset_url('/') %>', {xdomain: '.*\.voxmedia\.com'});
+</script>
+```
 
-	```sh
-	#!/bin/bash
+### 4. Thumbnail
 
-	BUILD_COMMAND="bundle exec middleman build"
-	INPUT_DATA=$(</dev/stdin)
-	SAVE_DATA_TO=data/autotune.json
-
-	echo "Saving autotune data to $SAVE_DATA_TO"
-	mkdir -p `dirname $SAVE_DATA_TO`
-	echo "$INPUT_DATA" > $SAVE_DATA_TO
-
-	$BUILD_COMMAND
-	```
-
-	Run `chmod +x autotune-build` from the terminal to make sure that the file has execution permission.
-
-3. `embed.txt.erb`
-
-	This is the embed code for projects created from the project. It is recommended that you use Pym.js to dynamically resize the iframe on content change.
-
-	- Copy [`Pym.js`](http://blog.apps.npr.org/pym.js/dist/pym.min.js) to the `source/javascripts` folder.
-	- Include the file in the index.html.erb file by adding this at the end of the file ```<%= javascript_include_tag  "pym" %>``` but before including `slideshow.js` like [here.](https://github.com/kavyasukumar/autotune-slideshow/blob/master/source/index.html.erb#L20)
-	- Initialize Pym child in the slideshow javascript, by adding the following line 
-
-
-		```js
-		var pymChild = new pym.Child();
-		```
-	- Add ` pymChild.sendHeight();` to the end of addSlides function
-
-	Now you are ready to create a embed code.
-
-	Add a `embed.txt.erb` file in the `source` folder. Copy the following lines to the file
-
-	```erb
-	<div data-analytics-class="embed" id="<%=data.autotune.slug %>__graphic"></div>
-	<%=javascript_include_tag('pym') %>
-	<script type="text/javascript">
-	new pym.Parent('<%=data.autotune.slug %>__graphic', '<%=asset_url('/') %>', {xdomain: '.*\.voxmedia\.com'});
-	</script>
-	```
-
-4. Thumbnail
-
-	Finally, add a image at the root and name it thumbnail.jpg
+Finally, add a image at the root and name it thumbnail.jpg
 
 	
 ## Adding blueprint to Autotune
