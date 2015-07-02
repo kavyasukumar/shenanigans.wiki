@@ -5,7 +5,6 @@ Autotune simplifies the process by abstracting away a lot of these repeated task
 ## Blueprints
 We're calling these Autotune-friendly tool templates `blueprints`. 
 
-
 - [[ Using existing blueprints | using-a-blueprint?]]
 - [[ Creating a new blueprint | how-to-create-a-blueprint]]
 
