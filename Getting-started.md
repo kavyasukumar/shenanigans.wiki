@@ -19,4 +19,4 @@ Follow setup instructions [[ here| setup]].
 Read more about the architecture and how it works [[ here | how-does-autotune-work?]]
 
 ## Dependencies
-See a list of [[Dependencies]].
+See a list of dependencies [[here | Dependencies]].
