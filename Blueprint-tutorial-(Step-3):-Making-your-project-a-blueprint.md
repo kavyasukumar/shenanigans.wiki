@@ -81,13 +81,13 @@ This is the embed code for projects created from the project. It is recommended 
 
 - Copy [`Pym.js`](http://blog.apps.npr.org/pym.js/dist/pym.min.js) to the `source/javascripts` folder.
 - Include the file in the index.html.erb file by adding this at the end of the file ```<%= javascript_include_tag  "pym" %>``` but before including `slideshow.js` like [here.](https://github.com/kavyasukumar/autotune-slideshow/blob/master/source/index.html.erb#L20)
-- Initialize Pym child in the slideshow javascript, by adding the following line 
+- Initialize Pym child in the slideshow javascript, by adding the following [line](https://github.com/kavyasukumar/autotune-slideshow/blob/master/source/javascripts/slideshow.js#L5) 
 
 
 	```js
 	var pymChild = new pym.Child();
 	```
-- Add ` pymChild.sendHeight();` to the end of addSlides function
+- Add [` pymChild.sendHeight();`](https://github.com/kavyasukumar/autotune-slideshow/blob/master/source/javascripts/slideshow.js#L26) to the end of addSlides function
 
 Now you are ready to create a embed code.
 
