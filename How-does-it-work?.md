@@ -1,0 +1,1 @@
+When a blueprint is added to Autotune, Autotune clones the git repo and allows the users to create projects from the blueprint. 

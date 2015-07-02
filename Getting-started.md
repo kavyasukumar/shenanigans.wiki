@@ -11,3 +11,9 @@ We're calling these Autotune-friendly tool templates `blueprints`.
 
 #### Projects 
 A `project` is a specific instance of a blueprint with data associated with it.
+
+## Setup
+Follow setup instructions [[ here| setup]].
+
+## How does it work?
+Read more about the architecture and how it works [[ here | how-does-autotune-work?]]
