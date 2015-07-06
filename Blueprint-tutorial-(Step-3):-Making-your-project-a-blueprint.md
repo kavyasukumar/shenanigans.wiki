@@ -112,4 +112,4 @@ Commit changes to your project and push the changes to `master` branch of your r
 
 ---
 
-Congratulations! You created your first blueprint. Add it to Autotune to start creating embeddable slideshows.
+Congratulations! You created your first blueprint. [[Add it to Autotune| Using-a-blueprint]] to start creating embeddable slideshows.
