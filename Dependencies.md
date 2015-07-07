@@ -1,6 +1,6 @@
 Autotune is an opensource tool and in turn relies on a number of opensource tools and technology. 
 
-Listed below are some of the dependencies.
+Listed below are some of the libraries used.
 
 > The list is provided for the purpose of aiding in setting up your environment and debugging. It is not a complete list of dependencies.
 
