@@ -2,8 +2,7 @@ Autotune is a [Rails engine](http://guides.rubyonrails.org/engines.html#what-are
 
 Autotune will run on Unix systems, there is no intention to support Windows.
 
-You'll need to setup a new Rails app to start. First make sure you have `redis`, `sqlite`, some sort
-of ruby, and rails.
+You'll need to setup a new Rails app to start. First follow the prereqs installation instruction to ready your dev environment.
 
 ### Prereqs
 
