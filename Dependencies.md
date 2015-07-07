@@ -38,4 +38,4 @@ Autotune is built as a Rails engine
 Default HTTP server
 
 ***
-In addition to the ones listed above, Autoyune uses numerous gems. See [Gemfile](https://github.com/voxmedia/autotune/blob/master/Gemfile.lock) for a complete list.
+In addition to the ones listed above, Autotune uses numerous gems. See [Gemfile](https://github.com/voxmedia/autotune/blob/master/Gemfile.lock) for a complete list.
