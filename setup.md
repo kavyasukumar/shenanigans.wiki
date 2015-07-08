@@ -15,11 +15,11 @@ brew update
 brew install redis sqlite
 ```
 
-#### Rails 2.1
+#### Ruby 2.1
 
 Autotune is developed against Ruby 2.1. Mac OS X Yosemite ships with ruby 2.0. Autotune may run on ruby 2.0. I tried it once and it did.
 
-The best way to get setup is to use `rbenv`. You can skip this if you use `rvm` or just install a new ruby via your package manager.
+The best way to get setup is to use a ruby manager such as `rvm`, `rbenv`, or `chruby`. You may also be able to install a new ruby via your package manager.
 
 On Mac OS X:
 
