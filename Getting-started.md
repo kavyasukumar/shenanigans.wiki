@@ -15,7 +15,7 @@ A `project` is a specific instance of a blueprint with data associated with it.
 Follow setup instructions [[ here| setup]].
 
 ## How does it work?
-Read more about the architecture and how it works [[ here | how-does-autotune-work?]]
+Read more about the architecture and how it works [[ here | How-does-it-work?]]
 
 ## Dependencies
 See a list of dependencies [[here | Dependencies]].
