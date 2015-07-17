@@ -14,6 +14,8 @@ Now that we have a barebones middleman app running, let us add a bootstrap image
 In `source/layouts/layout.erb` file, add the following lines inside the `<head>` tag as shown [here](https://github.com/kavyasukumar/autotune-slideshow/blob/master/source/layouts/layout.erb#L16-L22).
 
 ```html
+<!--jquery-->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
 <!-- Bootstrap files -->
 <!-- Latest compiled and minified CSS -->
 <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css">
