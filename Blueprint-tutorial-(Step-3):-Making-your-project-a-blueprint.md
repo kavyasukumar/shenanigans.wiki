@@ -101,7 +101,11 @@ new pym.Parent('<%=data.autotune.slug %>__graphic', '<%=asset_url('/') %>', {xdo
 </script>
 ```
 
-### 4. Thumbnail
+### 4. TheRubyRacer
+
+Add ```gem 'therubyracer', :platforms => :ruby``` to your Gemfile and `gem install therubyracer`.
+
+### 5. Thumbnail
 
 Finally, add a image at the root and name it thumbnail.jpg
 
