@@ -103,7 +103,7 @@ new pym.Parent('<%=data.autotune.slug %>__graphic', '<%=asset_url('/') %>', {xdo
 
 ### 4. TheRubyRacer
 
-Add ```gem 'therubyracer', :platforms => :ruby``` to your Gemfile and `gem install therubyracer && bundle install`.
+Add ```gem 'therubyracer', :platforms => :ruby``` to your Gemfile, then `gem install therubyracer && bundle install`.
 
 ### 5. Thumbnail
 
