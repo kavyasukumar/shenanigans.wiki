@@ -1,6 +1,6 @@
 `/autotune-config.json`
 
-This file in the blueprint's repo provides important data about the blueprint to Autotune.
+This file in the blueprint's repo provides important data about the blueprint to Autotune. This file must be formatted correctly in order for Autotune to load the blueprint. Blueprints with incorrectly formatted `autotune-config.json` files will be marked as `broken`.
 
 ### Blueprint Metadata
 
@@ -46,6 +46,8 @@ For instance, JSON snippet below will generate a form with a text input field an
 }
 ```
 
+As noted above, Autotune does require that a few specific fields be included in `autotune-config.json`. Therefore, simply dropping the code block above into `autotune-config.json` would not work. Check out the [`autotune-config.json`](https://github.com/kavyasukumar/autotune-slideshow/blob/master/autotune-config.json) in the example blueprint created in [[this tutorial | Blueprint-tutorial-(Step-1):-Intializing-your-project]] to see an example of a correctly formatted `autotune-config.json` file.
+
 ### Form builder
 
 Autotune, conveniently, provides a form builder for creating forms for your blueprints. You can access it at
@@ -54,3 +56,17 @@ Autotune, conveniently, provides a form builder for creating forms for your blue
 [[/images/formbuilder.gif]]
 
 Changes to the JSON on the right will be reflected on the form on the left immediately.
+
+### Configuration options
+
+Alpaca provides a variety of field types along with options for validation on specific types of fields. [View Alpaca's documentation](http://alpacajs.org/documentation.html) to read more about these fields and experiment with code snippets provided on its site.
+
+### Configuration for more complex blueprints
+
+Conveniently, [Alpaca provides support for dependencies](http://www.alpacajs.org/docs/api/dependencies.html). As per its documentation, 
+> JSON Schema provides support for dependencies as a means for describing dependencies between fields. Using dependencies, you can establish that `property2` should be supplied when `property1` is supplied.
+
+Basically, this means that you can configure fields to only show up when when certain criteria are met, and be hidden otherwise. This comes in very handy, say, when you're building a chart blueprint and need to configure the form so that specific fields only show up for certain types of charts.
+
+Here's an example of showing and hiding fields based on the type of chart selected by the user:
+![toggle options](https://cdn2.vox-cdn.com/uploads/chorus_asset/file/3918674/depend.0.gif)
