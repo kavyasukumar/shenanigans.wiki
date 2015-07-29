@@ -14,7 +14,7 @@ Autotune uses this file to create project configuration in the format we added i
 
 Add a `autotune-config.json` [file](https://github.com/kavyasukumar/autotune-slideshow/blob/master/autotune-config.json) in the project folder and copy the following into it.
 
-This file generates the project form that the user will fill in, which in turn will generate the data in the `autotune.json` file.
+This file generates the project form that the user will fill in, which in turn will generate the data in the `autotune.json` file. More information about how these two files interact is available [[here|Creating-dummy-data-for-blueprints]].
 
 ```json
 {
