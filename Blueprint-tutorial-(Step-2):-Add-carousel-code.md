@@ -122,7 +122,8 @@ end
 
 ### 5. Add dummy data for testing
 
-Create a [`data/autotune.json`](https://github.com/kavyasukumar/autotune-slideshow/blob/master/data/autotune.json) file with the following content
+Create a [`data/autotune.json`](https://github.com/kavyasukumar/autotune-slideshow/blob/master/data/autotune.json) file with the following content. 
+>Note: Once the blueprint is finished and loaded into autotune, the project form will generate this data. Creating this dummy data is necessary, however, in order to correctly load the blueprint into Autotune and for developing locally.  
 
 ```json
 {
