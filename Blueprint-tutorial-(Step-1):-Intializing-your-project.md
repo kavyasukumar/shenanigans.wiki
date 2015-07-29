@@ -16,4 +16,4 @@ Make sure you have `middleman` installed. If not run `gem install middleman` fro
 
 Now you have a middleman app running. In the [[next step|Blueprint-tutorial-(Step-2):-Add-carousel-code]], we will add code for carousel.
 
-Go to the [[next step|Blueprint-tutorial-(Step-2):-Add-carousel-code]]!
+Go to the [[next step|Blueprint-tutorial-(Step-2):-Add-carousel-code]]
