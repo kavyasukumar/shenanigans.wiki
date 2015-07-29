@@ -1,7 +1,7 @@
 So you’ve got an `autotune-config.json` that allows users to output custom [JSON](https://www.json.com/) for your blueprint. Now what? Let’s take advantage of all that data.   
   
-Middleman supports access via object notation for all files within a `data` folder at the root of your app. This means that you can reference anything in `autotune.json` with `data.autotune.<property>`.  
-  
+Middleman supports access via object notation for all files within a `data` folder at the root of your app. This means that you can reference anything in `autotune.json` with `data.autotune.<property>`.
+    
 The autotune object is accessible anywhere you could use ruby:  
   
 In the DOM...  
