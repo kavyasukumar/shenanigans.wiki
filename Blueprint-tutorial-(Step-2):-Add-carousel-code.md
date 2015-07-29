@@ -29,7 +29,7 @@ In `source/layouts/layout.erb` file, add the following lines inside the `<head>`
 
 ### 2. Add carousel markup
     
-Replace the existing markup in `source/index.html.erb` with the following like shown [here](https://github.com/kavyasukumar/autotune-slideshow/blob/2c1826e0ae0c2649293e4b2900bf45eba68e028a/source/index.html.erb).
+Replace the existing markup in `source/index.html.erb` with the following like shown [here](https://github.com/kavyasukumar/autotune-slideshow/blob/2c1826e0ae0c2649293e4b2900bf45eba68e028a/source/index.html.erb). [More details on how to access your Autotune data in an app...](https://github.com/voxmedia/autotune/wiki/Getting-Autotune-data-into-apps)
 ```html
 <script>
 var AUTOTUNE = <%=data.autotune.to_json %>;
