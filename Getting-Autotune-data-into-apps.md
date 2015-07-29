@@ -6,8 +6,10 @@ The autotune object is accessible anywhere you could use ruby:
   
 In the DOM...  
 ```<h1><%= data.autotune.title %></h1>```  
+  
 In your `config.rb`…  
 ```set :vertical, data.autotune.theme```  
+  
 Or elsewhere!  
   
 To access your data in javascript, add this to the top of your `index.html.erb`  
