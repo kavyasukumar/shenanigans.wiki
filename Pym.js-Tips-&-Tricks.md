@@ -1,6 +1,8 @@
 For creating embed.txt, we highly recommend using [Pym.js](http://blog.apps.npr.org/pym.js/), a Javascript library for responsively embedding iframes.
 
-Here are a few easy ways to use Pym.Js to add functionality to your embedded projects.
+Here are a few easy ways to use Pym.js to add functionality to your embedded projects.
+
+> NOTE: In Pym.js parlance, the parent page is the page you embed the iframe to. And the child frame is the page that is embedded. For more info read [Pym.js](http://blog.apps.npr.org/pym.js/) documentation.
 
 ## Simple responsive embed
 The following is a simple `embed.txt.erb` for your blueprint that makes the embed responsive.
