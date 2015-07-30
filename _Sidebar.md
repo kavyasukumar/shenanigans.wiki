@@ -5,6 +5,7 @@
 * [[Blueprints|Getting-started#blueprints]]
   * [[Using an existing blueprint| Using-a-blueprint]]
   * [[Creating a new blueprint| How-to-create-a-blueprint]]
+  * [[Converting existing project into a blueprint||Converting-an-existing-project-to-a-blueprint]]
   * [[Example blueprints|Example-blueprints]]
 * [[Troubleshooting|Troubleshooting]]
 * [[Reporting bugs| Reporting-bugs]]
