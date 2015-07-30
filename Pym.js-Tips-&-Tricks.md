@@ -10,11 +10,10 @@ The following is a simple `embed.txt.erb` for your blueprint that makes the embe
 <div data-analytics-class="embed" data-analytics-viewport="autotune" id="<%=data.autotune.slug %>__graphic"></div>
 <%=javascript_include_tag('pym') %>
 <script type="text/javascript">
-	new pym.Parent('<%=data.autotune.slug %>__graphic', '<%=asset_url('/') %>', {xdomain: '.*\.voxmedia\.com'});
+	new pym.Parent('<%=data.autotune.slug %>__graphic', '<%=asset_url('/') %>');
 </script>
 ```
 > Make sure that the file is saved as `embed.txt.erb`
-> Change the xdomain parameter to your domain
 
 In the blueprint's javascript add this
 ```js
