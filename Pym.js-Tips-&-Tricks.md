@@ -2,7 +2,7 @@ For creating embed.txt, we highly recommend using [Pym.js](http://blog.apps.npr.
 
 Here are a few easy ways to use Pym.Js to add functionality to your embedded projects.
 
-## Responsive embed
+## Simple responsive embed
 The following is a simple `embed.txt.erb` for your blueprint that makes the embed responsive.
 ```html
 <div data-analytics-class="embed" data-analytics-viewport="autotune" id="<%=data.autotune.slug %>__graphic"></div>
@@ -23,7 +23,13 @@ Anytime you add or remove content to the blueprint's DOM, send the new height to
 ```js
 pymChild.sendHeight();
 ```
-## Social share parent page's URL
+
+To make sure that the parent page can set the child's height correctly, make sure that the following css is applied to the `body` tag
+```css
+height:auto;
+```
+
+## Get parent page's URL for sharing
 When a user clicks a share button from your blueprint, often you want to share the parent page's url. `sendMessage` function in Pym.js can be used to send the parent page's url to the blueprint.
 
 Save the snippet below as `embed.txt.erb`
@@ -39,7 +45,7 @@ Save the snippet below as `embed.txt.erb`
 ```
 The script above waits for the child page, i.e. the blueprint to send a childLoaded message before sending its URL to the child. For this in the blueprint's javascript add the following
 
-1. Create a Pym Child and send `childLoaded` message
+Create a Pym Child and send `childLoaded` message
 ```js
 var parentPageUrl = document.URL,
    pymChild = new pym.Child();
@@ -47,9 +53,46 @@ pymChild.sendMessage('childLoaded', 'ready');
 ```
 > Don't forget to continue to call `sendHeight()` when content height changes
 
-2. Add a listener for the `setShareUrl` message as follows
+Add a listener for the `setShareUrl` message as follows
 ```js  
   pymChild.onMessage('setShareUrl', function(data) {
     data = JSON.parse(data)
     parentPageUrl = data.url;
+```
+
+## Scrolling the parent from the child
+When the height of the content in the child iframe changes drastically, sometimes you are left with a scroll position on the parent that is not ideal. You can use Pym.js to scroll the parent page.
+
+In this example we will scroll the parent page to the start of the iframe
+
+For this let's use the example above, but instead of just the parent page's url, let's also send the `id` of the `div` that contains the iframe.
+
+The new `embed.txt.erb` looks like this
+
+```html
+<div data-analytics-class="embed" data-analytics-viewport="autotune" id="<%= slug %>__graphic"></div>
+<%=javascript_include_tag('pym') %>
+<script>
+	var data = {};
+	data['url'] = document.URL;
+	data['slug'] = '<%= slug %>__graphic';
+	var pymParent = new pym.Parent('<%= slug %>__graphic', '<%= absolute_page_url %>', {xdomain: '.*\.voxmedia\.com'});
+	pymParent.onMessage('childLoaded', function() {
+		pymParent.sendMessage('shareInfo', JSON.stringify(data));
+	});
+</script>
+```
+
+The `shareInfo` handler stores the `slug` in addition to the parent page URL like this
+
+```js
+pymChild.onMessage('shareInfo', function(data) {
+    data = JSON.parse(data);
+    parentPageSlug = data.slug;
+});
+```
+
+Now for the actual scrolling, just call
+```js
+pymChild.scrollParentTo(parentPageSlug);
 ```
