@@ -8,7 +8,7 @@ You probably built the app for a one time use and it contains a lot of project s
 At the end of this step, your app should have an `index.html.erb` path that returns just the blueprint contents.
 
 ## 2. Decide on inputs
-Now that you have a clean and minimal app, you should figure out what inputs you need to collect from the user. Are the inputs going to come directly from Autotune form or do you need a spreadsheet? If you are going to use a spreadsheet or other data source, look for a way to bring this data into javascript as JSON.
+Now that you have a clean and minimal app, you should figure out what inputs you need to collect from the user. Are the inputs going to come directly from Autotune form or do you need a spreadsheet? If you are going to use a spreadsheet or other data source, look for a way to bring this data into javascript as JSON. We recommend [`middleman-google_drive`](https://github.com/voxmedia/middleman-google_drive).
 
 ## 3. Build Alpaca form and dummy data
 At the root of the project add `autotune-config.json` to build an Alpaca form to accept inputs you decided in step 2. Instructions are [[here|File-info:-autotune-config.json]]
