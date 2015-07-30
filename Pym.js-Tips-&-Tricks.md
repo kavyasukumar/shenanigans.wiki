@@ -26,9 +26,9 @@ Anytime you add or remove content to the blueprint's DOM, send the new height to
 pymChild.sendHeight();
 ```
 
-To make sure that the parent page can set the child's height correctly, make sure that the following css is applied to the `body` tag
+To make sure that the parent page can set the child's height correctly, make sure that the following css is applied.
 ```css
-height:auto;
+html, body { width:auto; height:auto; }
 ```
 
 ## Get parent page's URL for sharing
