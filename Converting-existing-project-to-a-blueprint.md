@@ -8,10 +8,10 @@ You probably built the app for a one time use and it contains a lot of project s
 At the end of this step, your app should have an `index.html.erb` path that returns just the blueprint contents.
 
 ## 2. Decide on inputs
-Now that you have a clean and minimal app, you should figure out what inputs you need to collect from the user. Are the inputs going to come directly from Autotune form or do you need a spreadsheet?
+Now that you have a clean and minimal app, you should figure out what inputs you need to collect from the user. Are the inputs going to come directly from Autotune form or do you need a spreadsheet? If you are going to use a spreadsheet or other data source, look for a way to bring this data into javascript as JSON.
 
 ## 3. Build Alpaca form and dummy data
-At the root of the project add `autotune-config.json` to build an Alpaca form to accept inputs you decided in step 3. Instructions are [[here|File-info%3A-autotune-config.json]]
+At the root of the project add `autotune-config.json` to build an Alpaca form to accept inputs you decided in step 2. Instructions are [[here|File-info:-autotune-config.json]]
 Set up a `data\autotune.json` file with example data. Follow instructions [[here|Creating-dummy-data-for-blueprints]]
 
 ## 4. Wire up data
@@ -24,7 +24,7 @@ Update your app to remove any hardcoding and references to local data. Instead u
 Running your project locally should function at this point. Make sure that it is using data from the newly-created `data\autotune.json` file.
 
 ## 5. Build script
-At the root of the project, add a `autotune-build` file and configure it to build the project. See instructions [[here|File-info%3A-autotune-build]].
+At the root of the project, add a `autotune-build` file and configure it to build the project. See instructions [[here|File-info:-autotune-build]].
 
 ## 6.`embed.txt`
 Finally, create an `embed.txt` or `embed.txt.erb` file that will return the embed code for the project. See examples [[here|Pym.js-Tips-&-Tricks]]
