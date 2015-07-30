@@ -12,6 +12,7 @@ Now that you have a clean and minimal app, you should figure out what inputs you
 
 ## 3. Build Alpaca form and dummy data
 At the root of the project add `autotune-config.json` to build an Alpaca form to accept inputs you decided in step 2. Instructions are [[here|File-info:-autotune-config.json]]
+
 Set up a `data\autotune.json` file with example data. Follow instructions [[here|Creating-dummy-data-for-blueprints]]
 
 ## 4. Wire up data
