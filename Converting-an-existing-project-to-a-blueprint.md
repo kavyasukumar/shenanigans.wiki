@@ -2,7 +2,7 @@ This page guides you through the process of converting an existing app or graphi
 
 > This guide assumes that your original app uses `middleman`. But the steps are applicable to any app
 
-## 1. Refactor.
+## 1. Refactor
 You probably built the app for a one time use and it contains a lot of project specific code and content. The first step is to clean all that out and refactor the code till you are left with only the part you want to keep in your blueprint.
 
 At the end of this step, your app should have an `index.html.erb` path that returns just the blueprint contents.
