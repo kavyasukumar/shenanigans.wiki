@@ -22,13 +22,15 @@ Update the `index.html.erb` page to pass the data to the javascript as shown [[h
 Update your app to remove any hardcoding and references to local data. Instead use `AUTOTUNE` JavaScript object to get data.
 
 ## 5. Test locally
-Running your project locally should function at this point. Make sure that it is using data from the newly-created `data\autotune.json` file.
+Running your project locally should work at this point. Fix any errors.
+
+Make sure that it is using data from the newly-created `data\autotune.json` file.
 
 ## 5. Build script
 At the root of the project, add a `autotune-build` file and configure it to build the project. See instructions [[here|File-info:-autotune-build]].
 
 ## 6.`embed.txt`
-Finally, create an `embed.txt` or `embed.txt.erb` file that will return the embed code for the project. See examples [[here|Pym.js-Tips-&-Tricks]]
+Finally, create an [[`embed.txt` | How-to-create-a-blueprint#required-files]] or `embed.txt.erb` file that will return the embed code for the project. See examples [[here|Pym.js-Tips-&-Tricks]]
 
 Push your code to the master branch of a repo accessible from your Autotune setup. Follow [[instructions| Using-a-blueprint]] to add the blueprint to Autotune. 
 
