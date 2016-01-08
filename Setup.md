@@ -49,7 +49,7 @@ Then create a new rails app:
 ```bash
 rails new autotune_app -m https://raw.githubusercontent.com/voxmedia/autotune/master/rails_template.rb
 ```
-Now your autotune rails project is ready to go. 
+Now your autotune rails project is ready to go.
 
 To start the server, run the following
 ```bash
@@ -58,3 +58,6 @@ bundle exec foreman start
 ```
 
 The site will be running at [http://localhost:3000](http://localhost:3000).
+
+## Customization
+Now you have the basic version of autotune running. Learn how to customize the setup [[here|Customizing-your-setup]].
