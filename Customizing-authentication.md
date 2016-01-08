@@ -20,7 +20,9 @@ Autotune uses themes as authorization groups. A user's access can be limited to 
 ## Setting up your own provider
 Adding your own authentication provider is easy with [omniAuth](https://github.com/intridea/omniauth/wiki#getting-started).
 
-Once your rails app is setup, the initializer for omniAuth can be found under `/config/initializers/omniauth.rb`. For instance, the following code snippet sets up `gitHub` as the auth provider for production, while keeping a developer authentication provider for other environments.
+Once your rails app is setup, the initializer for omniAuth can be found under `/config/initializers/omniauth.rb`. 
+
+The following code snippet, for instance, sets up `gitHub` as the auth provider for production, while keeping a developer authentication provider for other environments.
 
 ``` rb
 Rails.configuration.omniauth_preferred_provider = Rails.env.production? ? :github : :developer
