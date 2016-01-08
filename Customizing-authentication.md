@@ -12,7 +12,7 @@ Apart from authentication, the oAuth credentials are also used to authorize user
 
 - `superuser` : Super user privilege gives the user full access to everything in Autotune. Only super users can add new blueprints or manage existing ones.
 - `editor` : Editors can create projects as well as edit other users' projects.
-- `author` : Authors are the lowest privilege role. Authors can create projects. They can see only the projects they created and cannot edit other users' projects.
+- `author` : Author is the lowest privilege role. Authors can create projects. They can see only the projects they created and cannot edit other users' projects.
 
 ### Themes
 Autotune uses themes as authorization groups. A user's access can be limited to certain themes.
