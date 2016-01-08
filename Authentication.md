@@ -17,7 +17,7 @@ Apart from authentication, the oAuth credentials are also used to authorize user
 ### Themes
 Autotune uses themes as authorization groups. A user's access can be limited to certain themes.
 
-## Setting Up your own provider
+## Setting up your own provider
 Adding your own authentication provider is easy with [omniAuth](https://github.com/intridea/omniauth/wiki#getting-started).
 
 Once your rails app is setup, the initializer for omniAuth can be found under `/config/initializers/omniauth.rb`. For instance, the following code snippet sets up `gitHub` as the auth provider for production, while keeping a developer authentication provider for other environments.
