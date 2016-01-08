@@ -1,8 +1,8 @@
 Autotune is a [Rails engine](http://guides.rubyonrails.org/engines.html#what-are-engines-questionmark) that you can use in your own app.
 
-Autotune will run on Unix systems, there is no intention to support Windows.
+You'll need to setup a new Rails app to start using Autotune. First follow the prereqs installation instruction to ready your dev environment.
 
-You'll need to setup a new Rails app to start. First follow the prereqs installation instruction to ready your dev environment.
+> It is written to run on Unix systems, there is no intention to support Windows.
 
 ### Prereqs
 
