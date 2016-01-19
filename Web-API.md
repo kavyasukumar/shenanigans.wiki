@@ -8,7 +8,7 @@ All requests must set the Accept header:
 
     Accept: application/json
 
-All POST,PUT requests must set the Content-Type header:
+All POST, PUT, PATCH requests must set the Content-Type header:
 
     Content-Type: application/json
 
@@ -28,7 +28,13 @@ You can grab the API key of an existing user with the `get_api_key` rake task:
 
 ## Errors
 
-TK
+The API will emit appropriate HTTP status codes if there are errors: 4xx errors if the problem is with the request, 500 if there is an error on the server, 2xx for success.
+
+Errors that result from a bad request (4xx) will include a JSON payload with an `errors` attribute:
+
+    { "error": "Some message" }
+
+These error messages are intended to be presented directly to the user.
 
 ## Projects
 
