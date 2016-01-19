@@ -40,10 +40,10 @@ These error messages are intended to be presented directly to the user.
 
 ## Projects
 
-### List `GET /projects`
+#### List `GET /projects`
 Return a list of projects, sorted reverse chronologically by last update time.
 
-*API query options* (all are optional)
+_API query options_ (all are optional)
 
     /projects
       ?page=1            # return x page of results
@@ -53,7 +53,31 @@ Return a list of projects, sorted reverse chronologically by last update time.
       &pub_status=draft  # return only draft or only published projects (draft or published)
       &search=foo        # return projects with names and/or authors matching this string
 
-*Response format*
+_Response format_
+
+The JSON payload of the response is an array of objects. Each object has the following attributes:
+
+    status            # Project status: new, built, building, updating, broken
+    id                # ID of this project
+    slug              # Slug of this project
+    title             # Title of this project
+    preview_url       # Base URL to where the project is published
+    publish_url       # Base URL where the preview lives
+    type              # Type of project: graphic or app
+    blueprint_id      # ID of the blueprint used by this project
+    blueprint_title   # Full title of the blueprint used by this project
+    blueprint_version # Version of the blueprint that project is locked to
+    theme             # Slug of the theme
+    created_by        # Full name of the user who created this
+    user_id           # ID of the user who created this
+    created_at        # When this project was created
+    updated_at        # When this project was last changed
+    published_at      # When this project was published
+    data_updated_at   # When the form data in this project was last changed
+
+#### Get `GET /projects/<id_or_slug>`
+Return a project.
+
 
 ## Blueprints
 
