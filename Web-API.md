@@ -26,6 +26,8 @@ You can grab the API key of an existing user with the `get_api_key` rake task:
 
     $ rake get_api_key[bot@example.com]
 
+In production, API requests *must* go over HTTPS. The API is not designed to be secure over unencrypted connections.
+
 ## Errors
 
 The API will emit appropriate HTTP status codes if there are errors: 4xx errors if the problem is with the request, 500 if there is an error on the server, 2xx for success.
