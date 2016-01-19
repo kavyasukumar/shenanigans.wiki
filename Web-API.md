@@ -40,7 +40,20 @@ These error messages are intended to be presented directly to the user.
 
 ## Projects
 
-TK
+### List `GET /projects`
+Return a list of projects, sorted reverse chronologically by last update time.
+
+*API query options* (all are optional)
+
+    /projects
+      ?page=1            # return x page of results
+      &per_page=15       # return x number of results per page
+      &theme=abc123      # return projects that are using this theme name (slug of theme)
+      &blueprint_title=1 # return projects that are using this blueprint (ID of blueprint)
+      &pub_status=draft  # return only draft or only published projects (draft or published)
+      &search=foo        # return projects with names and/or authors matching this string
+
+*Response format*
 
 ## Blueprints
 
