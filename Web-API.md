@@ -95,6 +95,9 @@ The JSON payload of the response is an array of objects. Each object has the fol
     preview_url       # Base URL to where the project is published
     publish_url       # Base URL where the preview lives
     type              # Type of project: graphic or app
+    screenshot_sm_url # Complete url to a small breakpoint screenshot
+    screenshot_lg_url # Complete url to a large breakpoint screenshot
+    screenshot_md_url # Complete url to a medium breakpoint screenshot
     blueprint_id      # ID of the blueprint used by this project
     blueprint_title   # Full title of the blueprint used by this project
     blueprint_version # Version of the blueprint that project is locked to
@@ -116,11 +119,9 @@ Return a project.
 blueprint_config  # Contains all the config data for the blueprint (contents of autotune-config.json)
 slug_sans_theme   # Version of the slug with the leading theme name removed
 data              # The data for populating the form
+embed_html        # HTML embed code
 output            # Shell output from the last build; superuser only
 ```
-
-#### `GET /projects/<id or slug>/embed_code`
-Get an HTML embed code
 
 #### `POST /projects`
 Create a new project
