@@ -21,10 +21,16 @@ Autotune requires a simple bearer token in your HTTP headers for API access:
 You can create a machine account for accessing the API with the `create_superuser` rake task:
 
     $ rake autotune:create_superuser[bot@example.com]
+    Superuser with name 'autobot_machine' and email 'bot@example.com':
+    User ID: 1
+    API key: abc123
 
 You can grab the API key of an existing user with the `get_api_key` rake task:
 
     $ rake autotune:get_api_key[bot@example.com]
+    Superuser with name 'autobot_machine' and email 'bot@example.com':
+    User ID: 1
+    API key: abc123
 
 In production, API requests *must* go over HTTPS. The API is not designed to be secure over unencrypted connections.
 
