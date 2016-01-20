@@ -40,10 +40,10 @@ These error messages are intended to be presented directly to the user.
 
 ## Projects
 
-#### List `GET /projects`
+#### `GET /projects`
 Return a list of projects, sorted reverse chronologically by last update time.
 
-_API query options_ (all are optional)
+**API query options** (all are optional)
 
     /projects
       ?page=1            # return x page of results
@@ -53,7 +53,7 @@ _API query options_ (all are optional)
       &pub_status=draft  # return only draft or only published projects (draft or published)
       &search=foo        # return projects with names and/or authors matching this string
 
-_Response format_
+**Response format**
 
 The JSON payload of the response is an array of objects. Each object has the following attributes:
 
@@ -75,9 +75,16 @@ The JSON payload of the response is an array of objects. Each object has the fol
     published_at      # When this project was published
     data_updated_at   # When the form data in this project was last changed
 
-#### Get `GET /projects/<id_or_slug>`
+#### `GET /projects/<id_or_slug>`
 Return a project.
 
+**Response format**
+
+  *Includes all attributes returned in the list, plus these...*
+  blueprint_config  # Contains all the config data for the blueprint (contents of autotune-config.json)
+  slug_sans_theme   # Version of the slug with the leading theme name removed
+  data              # Data which will be fed into
+  output
 
 ## Blueprints
 
