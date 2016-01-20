@@ -28,7 +28,7 @@ You can create a machine account for accessing the API with the `create_superuse
 You can grab the API key of an existing user with the `get_api_key` rake task:
 
     $ rake autotune:get_api_key[bot@example.com]
-    Superuser with name 'autobot_machine' and email 'bot@example.com':
+    Account with name 'autobot_machine' and email 'bot@example.com':
     User ID: 1
     API key: abc123
 
