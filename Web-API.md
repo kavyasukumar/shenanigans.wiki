@@ -119,19 +119,47 @@ data              # The data for populating the form
 output            # Shell output from the last build; superuser only
 ```
 
+#### `GET /projects/<id or slug>/embed_code`
+Get an HTML embed code
+
 #### `POST /projects`
 Create a new project
 
 **JSON Payload**
 
-TK
+While it's possible to include all fields in the payload for creating or updating, all but a few fields are ignored.
+
+```json
+{
+  "title": "foo bar",   # required
+  "blueprint_id": 1,    # required
+  "theme": "vox",   # required
+  "slug": "foo-bar",
+  "data": {}
+}
+```
+
+After creation, an upgrade and build are automatically triggered.
 
 #### `PUT /projects/<id or slug>`
 Update a project
 
 **JSON Payload**
 
-TK
+While it's possible to include all fields in the payload for creating or updating, all but a few fields are ignored.
+
+```json
+{
+  "title": "foo bar",
+  "theme": "vox",
+  "slug": "foo-bar",
+  "data": {}
+}
+```
+
+The `data` element overwrites everything saved in the project. It does not merge anything.
+
+After an update, a build is automatically triggered.
 
 #### `GET /projects/<id or slug>/update_snapshot`
 Upgrade a project to the current version of the blueprint.
