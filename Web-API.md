@@ -28,6 +28,31 @@ You can grab the API key of an existing user with the `get_api_key` rake task:
 
 In production, API requests *must* go over HTTPS. The API is not designed to be secure over unencrypted connections.
 
+**Custom authorization headers**
+
+You can change how Autotune handles Authorization headers by adding a lambda method to the `Autotune.configuration.verify_authorization_header` configuration option. The new method should take one parameter (the contents of the `Authorization` header) and return an `Autotune::User` object.
+
+In your `config/initializers/autotune.rb` add something like:
+
+```ruby
+  Autotune.configuration.verify_authorization_header = lambda do |auth_header|
+    if auth_header =~ /^CHORUS-SESSION-TOKEN/
+      token = /token="?([^"]+)"?/.match(auth_header)[1]
+      uid = /uid="?(\d+)"?/.match(auth_header)[1]
+
+      auth = Autotune::Authorization.find_by_uid(uid)
+      return auth.user if auth.present? && a.credentials['token'] == token
+    end
+    return nil
+  end
+```
+
+Using this example, Autotune will handle Authorization headers in the format:
+
+    Authorization: CHORUS-SESSION-TOKEN uid=123 token=foobar
+
+Which is how Vox Media allows API calls to Autotune from other parts of Chorus.
+
 ## Errors
 
 The API will emit appropriate HTTP status codes if there are errors: 4xx errors if the problem is with the request, 500 if there is an error on the server, 2xx for success.
@@ -80,11 +105,13 @@ Return a project.
 
 **Response format**
 
-  *Includes all attributes returned in the list, plus these...*
+```
+  # Includes all attributes returned in the list, plus these...
   blueprint_config  # Contains all the config data for the blueprint (contents of autotune-config.json)
   slug_sans_theme   # Version of the slug with the leading theme name removed
   data              # Data which will be fed into
   output
+```
 
 ## Blueprints
 
