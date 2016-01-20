@@ -35,21 +35,21 @@ You can change how Autotune handles Authorization headers by adding a lambda met
 In your `config/initializers/autotune.rb` add something like:
 
 ```ruby
-  Autotune.configuration.verify_authorization_header = lambda do |auth_header|
-    if auth_header =~ /^CHORUS-SESSION-TOKEN/
-      token = /token="?([^"]+)"?/.match(auth_header)[1]
-      uid = /uid="?(\d+)"?/.match(auth_header)[1]
+Autotune.configuration.verify_authorization_header = lambda do |auth_header|
+  if auth_header =~ /^CHORUS-SESSION-TOKEN/
+    token = /token="?([^"]+)"?/.match(auth_header)[1]
+    uid = /uid="?(\d+)"?/.match(auth_header)[1]
 
-      auth = Autotune::Authorization.find_by_uid(uid)
-      return auth.user if auth.present? && a.credentials['token'] == token
-    end
-    return nil
+    auth = Autotune::Authorization.find_by_uid(uid)
+    return auth.user if auth.present? && a.credentials['token'] == token
   end
+  return nil
+end
 ```
 
 Using this example, Autotune will handle Authorization headers in the format:
 
-    Authorization: CHORUS-SESSION-TOKEN uid=123 token=foobar
+    Authorization: CHORUS-SESSION-TOKEN uid=123, token=foobar
 
 Which is how Vox Media allows API calls to Autotune from other parts of Chorus.
 
@@ -57,7 +57,7 @@ Which is how Vox Media allows API calls to Autotune from other parts of Chorus.
 
 The API will emit appropriate HTTP status codes if there are errors: 4xx errors if the problem is with the request, 500 if there is an error on the server, 2xx for success.
 
-Errors that result from a bad request (4xx) will include a JSON payload with an `errors` attribute:
+Errors that result from a bad request (4xx) will include a JSON payload with an `error` attribute:
 
     { "error": "Some message" }
 
