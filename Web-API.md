@@ -100,18 +100,41 @@ The JSON payload of the response is an array of objects. Each object has the fol
     published_at      # When this project was published
     data_updated_at   # When the form data in this project was last changed
 
-#### `GET /projects/<id_or_slug>`
+#### `GET /projects/<id or slug>`
 Return a project.
 
 **Response format**
 
 ```
-  # Includes all attributes returned in the list, plus these...
-  blueprint_config  # Contains all the config data for the blueprint (contents of autotune-config.json)
-  slug_sans_theme   # Version of the slug with the leading theme name removed
-  data              # Data which will be fed into
-  output
+# Includes all attributes returned in the list above, plus these...
+blueprint_config  # Contains all the config data for the blueprint (contents of autotune-config.json)
+slug_sans_theme   # Version of the slug with the leading theme name removed
+data              # The data for populating the form
+output            # Shell output from the last build; superuser only
 ```
+
+#### `POST /projects`
+Create a new project
+
+**JSON Payload**
+
+TK
+
+#### `PUT /projects/<id or slug>`
+Update a project
+
+**JSON Payload**
+
+TK
+
+#### `GET /projects/<id or slug>/update_snapshot`
+Upgrade a project to the current version of the blueprint.
+
+#### `GET /projects/<id or slug>/build`
+Trigger a preview build of the project and deploy
+
+#### `GET /projects/<id or slug>/build_and_publish`
+Trigger a published build of the project and deploy
 
 ## Blueprints
 
