@@ -37,7 +37,7 @@ In your `config/initializers/autotune.rb` add something like:
 ```ruby
 Autotune.configuration.verify_authorization_header = lambda do |auth_header|
   if auth_header =~ /^CHORUS-SESSION-TOKEN/
-    token = /token="?([^"]+)"?/.match(auth_header)[1]
+    token = /token="?(\w+)"?/.match(auth_header)[1]
     uid = /uid="?(\d+)"?/.match(auth_header)[1]
 
     auth = Autotune::Authorization.find_by_uid(uid)
