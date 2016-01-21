@@ -92,6 +92,7 @@ The JSON payload of the response is an array of objects. Each object has the fol
     id                # ID of this project
     slug              # Slug of this project
     title             # Title of this project
+    built             # True if this project has ever been built successfully
     preview_url       # Base URL to where the project is published
     publish_url       # Base URL where the preview lives
     type              # Type of project: graphic or app
@@ -119,6 +120,7 @@ Return a project.
 blueprint_config  # Contains all the config data for the blueprint (contents of autotune-config.json)
 slug_sans_theme   # Version of the slug with the leading theme name removed
 data              # The data for populating the form
+error_message     # Error message for the user, if available
 embed_html        # HTML embed code
 output            # Shell output from the last build; superuser only
 ```
