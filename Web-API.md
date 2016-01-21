@@ -128,13 +128,13 @@ Create a new project
 
 **JSON Payload**
 
-While it's possible to include all fields in the payload for creating or updating, all but a few fields are ignored.
+While it's possible to include all fields in the payload for creating or updating, all but a few fields are ignored. The fields `title`, `blueprint` and `theme` are required.
 
 ```json
 {
-  "title": "foo bar",   # required
-  "blueprint_id": 1,    # required
-  "theme": "vox",   # required
+  "title": "foo bar",
+  "blueprint_id": 1,
+  "theme": "vox",
   "slug": "foo-bar",
   "data": {}
 }
