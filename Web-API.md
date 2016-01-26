@@ -79,8 +79,8 @@ Return a list of projects, sorted reverse chronologically by last update time.
     /projects
       ?page=1            # return x page of results
       &per_page=15       # return x number of results per page
-      &theme=abc123      # return projects that are using this theme name (slug of theme)
-      &blueprint_title=1 # return projects that are using this blueprint (ID of blueprint)
+      &theme=vox         # return projects that are using this theme name (slug of theme)
+      &blueprint=quiz    # return projects that are using this blueprint (slug of blueprint)
       &pub_status=draft  # return only draft or only published projects (draft or published)
       &search=foo        # return projects with names and/or authors matching this string
 
@@ -135,7 +135,7 @@ While it's possible to include all fields in the payload for creating or updatin
 ```json
 {
   "title": "foo bar",
-  "blueprint_id": 1,
+  "blueprint": "quiz",
   "theme": "vox",
   "slug": "foo-bar",
   "data": {}
