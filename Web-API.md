@@ -175,4 +175,69 @@ Trigger a published build of the project and deploy
 
 ## Blueprints
 
-TK
+#### `GET /blueprints`
+Return a list of blueprints, sorted reverse chronologically by last update time.
+
+**API query options** (all are optional)
+
+    /blueprints
+      ?type=app          # filter by blueprint type (app or graphic)
+      &status=ready      # filter by blueprint status (new, updating, testing, ready, broken)
+      &search=foo        # return blueprints with titles matching this string
+
+**Response format**
+
+The JSON payload of the response is an array of objects. Each object has the following attributes:
+
+    status            # blueprint status: new, testing, ready, updating, broken
+    id                # ID of this blueprint
+    slug              # Slug of this blueprint
+    title             # Title of this blueprint
+    repo_url          # URL of git repo where blueprint code is stored
+    thumb_url         # URL for a blueprint preview image
+    type              # Type of blueprint: graphic or app
+    config            # Contents of the blueprint's autotune-config.json configuration file
+    version           # Git commit hash representing the latest version loaded by autotune
+    created_at        # When this blueprint was created
+    updated_at        # When this blueprint was last changed
+
+#### `GET /blueprints/<id or slug>`
+Return a blueprint.
+
+Response format matches format used in the list API call above.
+
+#### `POST /blueprints`
+Create a new blueprint
+
+**JSON Payload**
+
+The fields `title` and `repo_url` are required.
+
+```json
+{
+  "title": "foo bar",
+  "repo_url": "git@github.com:voxmedia/autotune-example-blueprint.git",
+  "slug": "foo-bar"
+}
+```
+
+After creation, a repo update is automatically triggered.
+
+#### `PUT /blueprints/<id or slug>`
+Update a blueprint
+
+**JSON Payload**
+
+There are no required fields for updates.
+
+```json
+{
+  "title": "foo bar",
+  "repo_url": "git@github.com:voxmedia/autotune-example-blueprint.git",
+  "slug": "foo-bar",
+  "status": "ready"
+}
+```
+
+#### `GET /blueprints/<id or slug>/update_repo`
+Upgrade the blueprint to the the latest version in the git repository.
