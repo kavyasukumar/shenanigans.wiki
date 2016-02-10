@@ -130,13 +130,13 @@ Create a [`data/autotune.json`](https://github.com/kavyasukumar/autotune-slidesh
   "title": "A sample slideshow",
   "slug": "sample-slideshow",
   "theme": "default",
-  "slides":[
+  "images":[
 	  {
-	  	"image":"http://kavyasukumar.com/apps/imgSlider/img/before.jpg",
+	  	"src":"http://kavyasukumar.com/apps/imgSlider/img/before.jpg",
 	  	"caption":"Evanston, IL at night."
 	  },
 	  {
-	  	"image":"http://kavyasukumar.com/apps/imgSlider/img/after.jpg",
+	  	"src":"http://kavyasukumar.com/apps/imgSlider/img/after.jpg",
 	  	"caption":"Evanston, IL in the morning."
 	  }
   ]
