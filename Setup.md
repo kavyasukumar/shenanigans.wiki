@@ -59,5 +59,8 @@ bundle exec foreman start
 
 The site will be running at [http://localhost:3000](http://localhost:3000).
 
-## Customization
-Now you have the basic version of autotune running. Learn how to customize the setup [[here|Customizing-your-setup]].
+## Next up
+
+  * [[Project Deployment | Customizing-deployment]]
+  * [[Authentication | Customizing-authentication]]
+  * [[Themes | Customizing-themes]]
