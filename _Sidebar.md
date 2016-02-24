@@ -2,7 +2,10 @@
 * [[Getting started|getting-started]]
 * [[How it works|How-does-it-work?]]
 * [[Setup|setup]] 
-  * [[ Customizing your setup | customizing-your-setup]]
+  * [[Project Deployment | Customizing-deployment]]
+  * [[Authentication | Customizing-authentication]]
+  * [[Themes | Customizing-themes]]
+
 * [[Blueprints|Getting-started#blueprints]]
   * [[Using an existing blueprint| Using-a-blueprint]]
   * [[Creating a new blueprint| How-to-create-a-blueprint]]
