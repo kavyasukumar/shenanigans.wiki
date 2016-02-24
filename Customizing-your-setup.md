@@ -2,5 +2,7 @@ Once you have the basic version of Autotune installed, you can customize it to s
 
 Here are a few things that can be easily modified
 
+- [[Project Deployment | Customizing-deployment]]
 - [[Authentication | Customizing-authentication]]
 - [[Themes | Customizing-themes]]
+
