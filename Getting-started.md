@@ -19,7 +19,7 @@ Groups are used to control access to projects in Autotune.
 
 
 ## Themes
-A theme is a set of variables that are passed on to the project. This can include colors, styles and social media account handles.
+A theme is a set of variables that are passed on to the project. A blueprint can use this to control how it looks.
 
 - [[ More about themes | Themes]]
 - [[ Customizing themes | Customizing-themes]]
