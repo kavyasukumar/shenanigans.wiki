@@ -15,7 +15,7 @@ A `project` is a specific instance of a blueprint with data associated with it.
 Groups are used to control access to projects in Autotune.
 
 - [[ More about groups | Groups]]
-- [[ Customizing groups | Customizing-authentication]]
+- [[ Customizing groups | Customizing-authorization]]
 
 
 ## Themes
