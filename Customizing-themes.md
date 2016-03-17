@@ -8,7 +8,7 @@ Additional themes can be created in the UI by user with `superuser` or `designer
 
 ## Defining themes
 
-Generic theme at `config\initializers\autotune.rb`. This is used as the template for all themes.
+Generic theme is defined at `config\initializers\autotune.rb`. This is used as the template for all themes.
 
 ```rb
 conf.generic_theme = {
@@ -28,3 +28,7 @@ conf.generic_theme = {
   }
 }
 ```
+
+This theme can be modified to specify variables or properties that all blueprints should have access to.
+
+> Be careful when you remove a variable. One of your blueprints may depend on it.
