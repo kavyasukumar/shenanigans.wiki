@@ -1,7 +1,3 @@
-Autotune uses oAuth providers for authentication.
-
-At Vox Media, we use Chorus as the authentication provider. However, it can be set up to use any provider like GitHub, Twitter or your organization's authentication system as long as it is oAuth compliant.
-
 Authenticated users are authorized in Autotune is done via [[ groups | Groups]] and roles.
 
 ### Roles
