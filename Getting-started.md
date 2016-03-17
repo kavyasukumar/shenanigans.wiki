@@ -17,13 +17,12 @@ Groups are used to control access to projects in Autotune.
 - [[ More about groups | Groups]]
 - [[ Customizing groups | Customizing-authentication]]
 
-Autotune comes with a `Generic` group if nothing is specified. New groups are added as they are encountered during authentication and authorization.
-
 
 ## Themes
 A theme is a set of variables that are passed on to the project. This can include colors, styles and social media account handles.
 
-A group can have one or more themes.
+- [[ More about themes | Themes]]
+- [[ Customizing themes | Customizing-themes]]
 
 
 ## Setup
