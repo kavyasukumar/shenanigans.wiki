@@ -1,14 +1,4 @@
-Authenticated users are authorized in Autotune via [[ groups | Groups]] and roles.
-
-### Roles
-Autotune supports four roles - *superuser*, *designer*, *editor* and *author*.
-
-- `superuser` : Super user privilege gives the user full access to everything in Autotune. Only super users can add new blueprints or manage existing ones.
-- `designer` : Designers have editor privileges plus access to create and edit themes.
-- `editor` : Editors can create projects as well as edit other users' projects.
-- `author` : Author is the lowest privilege role. Authors can create projects. They can see only the projects they created and cannot edit other users' projects.
-
-These roles can be assigned at a global level or a group level.
+Authenticated users are authorized in Autotune via [[ groups | Groups]] and [[roles | Groups#roles]].
 
 ## Creating groups
 Autotune comes with a `Generic` group if nothing is specified. New groups are added as they are encountered during authentication.
