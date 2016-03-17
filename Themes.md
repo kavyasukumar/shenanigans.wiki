@@ -14,7 +14,7 @@ Read more about [[customizing themes | Customizing-themes]] in your autotune set
 
 Themes belong to `groups`. A group has one or more themes.
 
-Read more about groups [[here | Groups]] and about [[customizing | Customizing-authentication]] them.
+Read more about groups [[here | Groups]] and about [[customizing | Customizing-authorization]] them.
 
 
 
