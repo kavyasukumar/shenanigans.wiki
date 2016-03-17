@@ -11,16 +11,14 @@ Autotune uses [*omniauth*](https://github.com/intridea/omniauth) to implement oA
 Apart from authentication, the oAuth credentials are also used to authorize users. Autotune supports three roles - *superuser*, *editor* and *author*.
 
 - `superuser` : Super user privilege gives the user full access to everything in Autotune. Only super users can add new blueprints or manage existing ones.
+- `designer` : Designers have editor privileges plus access to create and edit themes.
 - `editor` : Editors can create projects as well as edit other users' projects.
 - `author` : Author is the lowest privilege role. Authors can create projects. They can see only the projects they created and cannot edit other users' projects.
-
-### Themes
-Autotune uses themes as authorization groups. A user's access can be limited to certain themes.
 
 ## Setting up your own provider
 Adding your own authentication provider is easy with [omniAuth](https://github.com/intridea/omniauth/wiki#getting-started).
 
-Once your rails app is setup, the initializer for omniAuth can be found under `/config/initializers/omniauth.rb`. 
+Once your rails app is setup, the initializer for omniAuth can be found under `/config/initializers/omniauth.rb`.
 
 The following code snippet, for instance, sets up `gitHub` as the auth provider for production, while keeping a developer authentication provider for other environments.
 
@@ -34,7 +32,17 @@ end
 
 Modify this file as required to customize your providers.
 
-## Adding authorization
+## Groups and authorization
+Groups are used to control access to projects in Autotune.
+
+A group has one or more themes. A user's role on a group determines the privileges he/she has for blueprints, projects and themes.
+
+See more about roles above.
+
+
+## Creating groups
+Autotune comes with a `Generic` group if nothing is specified. New groups are added as they are encountered during authentication and authorization.
+
 Authorization is done by the `verify_omniauth` function in `/config/initializers/autotune.rb`.
 
 See code [here](https://github.com/voxmedia/autotune/blob/master/rails_template.rb#L130-L144) for documentation on how to assign roles.

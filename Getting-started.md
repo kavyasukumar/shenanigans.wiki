@@ -3,13 +3,25 @@ News-apps teams everywhere are building tools to generate reusable components li
 Autotune simplifies the process by abstracting away a lot of these repeated tasks and standardizing it while providing an interface to manage and keep track of all these projects.
 
 ## Blueprints
-We're calling these Autotune-friendly tool templates `blueprints`. 
+We're calling these Autotune-friendly tool templates `blueprints`.
 
 - [[ Using existing blueprints | using-a-blueprint]]
 - [[ Creating a new blueprint | how-to-create-a-blueprint]]
 
-## Projects 
+## Projects
 A `project` is a specific instance of a blueprint with data associated with it.
+
+## Groups
+Groups are used to control access to projects in Autotune.
+
+Autotune comes with a `Generic` group if nothing is specified. New groups are added as they are encountered during authentication and authorization.
+
+
+## Themes
+A theme is a set of variables that are passed on to the project. This can include colors, styles and social media account handles.
+
+A group can have one or more themes.
+
 
 ## Setup
 Follow setup instructions [[ here| setup]].
