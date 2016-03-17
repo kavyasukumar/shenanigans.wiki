@@ -12,6 +12,7 @@ Welcome to the **Autotune** - a centralized management system for your charts, g
 * [[Setup|setup]]
   * [[Project Deployment | Customizing-deployment]]
   * [[Authentication | Customizing-authentication]]
+  * [[Authorization | Customizing-authorization]]
   * [[Themes | Customizing-themes]]
 * [[Blueprints|Getting-started#blueprints]]
   * [[Using an existing blueprint| Using-a-blueprint]]
