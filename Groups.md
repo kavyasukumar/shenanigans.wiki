@@ -20,4 +20,6 @@ Every group has a default theme which cannot be deleted. It can, however, be edi
 ## Groups and projects
 Every project is associated with a group through its theme. Access to the project is controlled by this group.
 
+---
+
 Read more about creating and customizing groups [[ here | Customizing-authorization]].
