@@ -16,13 +16,15 @@ Themes belong to `groups`. A group has one or more themes.
 
 Read more about groups [[here | Groups]] and about [[customizing | Customizing-authorization]] them.
 
+When a new group is created, it is automatically assigned a default theme. A group's default theme cannot be deleted. It can be edited by users with the required [[roles | Customizing-authorization#roles]]
+
 
 
 ## Inheritance in themes
 
 Themes follow an inheritance model. Every group has a default theme. More themes can be added to a group and they inherit from the default theme. Values specified at the theme level override the default value.
 
-The minimum required set of variables can be defined in the generic theme at `config\initializers\autotune.rb`. These values are inherited by all your new themes.
+The minimum required set of variables can be defined in the generic theme at `config\initializers\autotune.rb`. These values are copied over to all new themes.
 
 
 ## Using themes in blueprints
