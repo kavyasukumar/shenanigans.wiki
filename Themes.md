@@ -28,4 +28,3 @@ The minimum required set of variables can be defined in the generic theme at `co
 Theme gets converted into json on build and gets passed on to the project under `theme_data` property.
 > theme_data json current only supports up to two levels of nesting
 
-TKTK
