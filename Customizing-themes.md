@@ -32,3 +32,5 @@ conf.generic_theme = {
 This theme can be modified to specify variables or properties that all blueprints should have access to.
 
 > Be careful when you remove a variable. One of your blueprints may depend on it.
+
+> Theme definition only supports two levels of nesting
