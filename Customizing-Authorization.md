@@ -1,4 +1,4 @@
-Authenticated users are authorized in Autotune is done via [[ groups | Groups]] and roles.
+Authenticated users are authorized in Autotune via [[ groups | Groups]] and roles.
 
 ### Roles
 Autotune supports four roles - *superuser*, *designer*, *editor* and *author*.
