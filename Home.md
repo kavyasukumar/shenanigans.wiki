@@ -9,7 +9,7 @@ Welcome to the **Autotune** - a centralized management system for your charts, g
 
 * [[Getting started|getting-started]]
 * [[How it works|How-does-it-work?]]
-* [[Setup|setup]] 
+* [[Setup|setup]]
   * [[Project Deployment | Customizing-deployment]]
   * [[Authentication | Customizing-authentication]]
   * [[Themes | Customizing-themes]]
